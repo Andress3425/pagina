@@ -1,0 +1,534 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body{
+  margin: 0;
+  padding: 0;
+  padding-top: 80px;
+  height: 100vh;
+  background-image: URL(https://img.freepik.com/fotos-premium/fondo-abstracto-futurista-generado-ia_193066-6040.jpg);
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center; 
+  background-attachment: fixed; 
+
+}
+
+/*MENU NAVEGACION*/
+.navegacion {
+  background: linear-gradient(to bottom, #2420fa,#000000);
+  padding: 0px;
+  position: fixed;
+  width: 100%;
+  height: 70px;
+  margin: auto;
+  overflow: hidden;
+  z-index: 100;
+  margin-top: -85px;
+}
+
+.navegacion ul  {
+  display: flex;
+  list-style: none;
+  padding: 1px;
+  font-size: 5px;
+  margin-left: 320px;
+  margin-bottom: 30px;
+} 
+
+a {
+  display: flex;
+  margin: 15px;
+  font-size: 30px;
+  margin: auto;
+  cursor: pointer;
+  margin: 0 40px;
+  color: #ffffff;
+  font-family: sans-serif;
+  bottom: 15px;
+  padding: 0.5em;
+  margin-left: 45px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  }
+
+  a:hover {
+    background: #2420fa
+  }
+
+
+.navegacion .nave{
+  display: flex;
+  margin: 15px;
+  font-size: 35px;
+  margin: auto;
+  cursor: pointer;
+  margin: 0 40px;
+  color: #ffffff;
+  font-family: sans-serif;
+  bottom: 15px;
+  padding: 0.5em;
+  margin-left: 0px;
+  transition: transform 250ms ease, box-shadow 250ms ease;
+  will-change: transform;
+}
+
+.navegacion .nave:hover{
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgb(0, 0, 0);
+  z-index: 5;
+}
+/*FIN NAVEGACION*/
+
+/*CARRITO DE COMPRAS*/
+.carrito{
+  margin-left: 200px;
+  margin-bottom: 500px;
+  width: 90px;
+  height: 75px;
+  cursor: pointer;
+}
+
+.mini-carrito {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  width: 250px;
+  background: #fff;
+  border: 2px solid #333;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  display: none; 
+  z-index: 1000;
+}
+
+.mini-carrito h3 {
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+.mini-carrito ul {
+  list-style: none;
+  padding: 0;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.mini-carrito ul li {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.mini-carrito button {
+  background: #1aff00;
+  border: none;
+  padding: 8px 12px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.mini-carrito ul li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mini-carrito .eliminar {
+  background: red;
+  border: none;
+  color: white;
+  font-size: 14px;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  text-align: center;
+  line-height: 20px;
+  padding: 0;
+}
+
+.mini-carrito .eliminar:hover {
+  background: darkred;
+}
+
+
+
+
+/*INICIO CARROUSEL*/
+
+.carousel {
+  width: 100%;
+  max-width: 1100px;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  margin: auto;
+  margin-top: 90px;
+}
+
+.carousel img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: fade 25s infinite;
+}
+
+.carousel img:nth-child(1) { animation-delay: 0s; }
+.carousel img:nth-child(2) { animation-delay: 5s; }
+.carousel img:nth-child(3) { animation-delay: 10s; }
+.carousel img:nth-child(4) { animation-delay: 15s; }
+
+
+@keyframes fade {
+  0%   { opacity: 0; }
+  5%   { opacity: 1; }
+  20%  { opacity: 1; }
+  25%  { opacity: 0; }
+}
+
+/*FIN CARROUSEL*/
+
+/*INICIO GRID*/
+
+.container{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: auto auto auto;
+  column-gap: 10px;
+  row-gap: 10px;
+  background-color:  rgb(3, 19, 140);
+  border: 10px solid;
+  width: 52rem;
+  height: 36rem;
+  padding-bottom: 50px;
+  margin-left: 300px;
+  margin-top: 50px;
+  
+
+}
+
+.obj{
+  border: 8px solid;
+  height: 230px;
+  width: 200px;
+  margin-left: 25px;
+  margin-top: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 250ms ease, box-shadow 250ms ease;
+  will-change: transform;
+}
+
+.obj:hover{
+  transform: scale(1.1);
+  box-shadow: 0 20px 50px #2420fa;
+  z-index: 5;
+}
+.obj img{
+  width: 150px;
+  height: 150px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  object-fit: cover;
+  justify-self: center;
+  margin-left: 200px;
+  margin-bottom: 20px;
+}
+
+
+
+.obj .cpu{
+  margin-left: 190px;
+}
+.obj .vent{
+  width: 130px;
+  height: 180px;
+  margin-left: 180px;
+}
+
+.obj .ram{
+  margin-left: 150px;
+}
+
+.obj .link{
+transform: translate(-180px, 90px);
+font-size: 20px;
+color: white;
+text-align: center;
+font-family: Arial, Helvetica, sans-serif;
+height: 40px;
+width: 100px;
+font-weight: bold;
+white-space: nowrap;
+}
+
+
+/*FIN GRID*/
+
+/* GRID DE CARDS */
+h1 {
+  text-align: center;
+  margin: 30px 0;
+  color: #ffffff;
+  font-size: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin-top: 100px;
+}
+
+/*INICIO CARD*/
+
+.productos {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+  max-width: 1000px;   
+  margin: 0 auto;      
+}
+
+.card {
+  background:white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
+.card img {
+   display: block;
+  margin: 0 auto;       
+  width: 300px;         
+  height: 250px;        
+  object-fit: contain;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #e60000;
+  margin: 50px 0;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 50px;
+  padding: 10px 15px;
+  background: #2420fa;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #009e03;
+}
+
+.old{
+  text-decoration:line-through;
+  font-size: 20px;
+}
+/*FIN CARD*/
+
+/*FOOTER*/
+
+
+footer {
+  background: linear-gradient(to bottom, #2420fa, #000000);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 50px;
+  height: 12rem;
+}
+
+footer p{
+  margin: 0;
+  font-size: 20px;
+  color: #fff;
+  text-align: center;
+  margin-top: 10px;
+  margin-left: 100px;
+}
+
+footer h3{
+  margin: 0;
+  font-size: 25px;
+  color: #fff;
+  text-align: center;
+  margin-left: 70px;
+  padding-bottom: -45px;
+}
+
+
+
+/*BOTON HAMBURGUESA*/
+.hamburger {
+  position: fixed;
+  top: 90px;
+  left: 20px;
+  background: #2000A1;
+  color: white;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 8px;
+  z-index: 200;
+}
+
+/*SIDEBAR*/
+.sidebar {
+  width: 220px;
+  background: linear-gradient(to left, #2420fa,#000000);;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  left: -220px; 
+  top: 0;
+  transition: left 0.3s ease;
+  z-index: 150;
+  padding-top: 200px;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar h2 {
+  margin-top: 5;
+  font-size: 20px;
+  margin-bottom: 50px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 15px 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  margin-top: -5px;
+  display: block;
+  padding: 8px;
+  border-radius: 5px;
+  transition: background 0.3s ease, transform 250ms ease, box-shadow 250ms ease;
+    will-change: transform;
+  }
+
+  .sidebar a:hover{
+    transform: scale(1.05);
+    box-shadow: 0 20px 50px rgb(93, 10, 194);
+    z-index: 5;
+  }
+/*FIN SIDEBAR*/
+
+/*ESTILO DE CONOCENOS*/
+.conocenos {
+  padding-top: 100px; /* espacio por el menú fijo */
+  max-width: 1000px;
+  margin: auto;
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.conocenos h1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.presentacion p {
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+
+.mision-vision {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.mision-vision .box {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+  width: 45%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.valores {
+  margin-bottom: 40px;
+}
+
+.valores ul {
+  list-style: none;
+  padding: 0;
+  font-size: 18px;
+}
+
+.equipo .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.equipo .card {
+  background: white;
+  color: black;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.equipo .card:hover {
+  transform: translateY(-5px) scale(1.05);
+}
+
+.equipo img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.equipo .card-body {
+  padding: 15px;
+}

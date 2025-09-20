@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Procesadores</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+  <header>
+    <nav class="navegacion">
+      <ul>
+        <li><a href="index.html" class="menu">INICIO</a></li>
+        <li><a href="ram.html" class="menu">PRODUCTOS</a></li>
+        <li><a href="conocenos.html" class="menu">CONÓCENOS</a></li>
+        <li><img src="./img/icons8-carrito-de-compras-100.png" alt="Carrito" class="carrito"></li>
+      </ul>
+    </nav>
+  </header>
+
+<div id="mini-carrito" class="mini-carrito">
+  <h3>🛒 Carrito</h3>
+  <ul id="lista-carrito"></ul>
+  <p><strong>Total:</strong> $<span id="total">0</span></p>
+  <button id="finalizar">Finalizar compra</button>
+</div>
+
+  
+  <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+  
+  <nav class="sidebar">
+    <h2>CATEGORÍAS</h2>
+    <ul>
+      <li><a href="hdd.html">Discos Duros</a></li>
+      <li><a href="mother.html">Placas Base</a></li>
+      <li><a href="cpu.html">Procesadores</a></li>
+      <li><a href="ram.html">Memorias RAM</a></li>
+      <li><a href="video.html">Tarjetas de Video</a></li>
+      <li><a href="fuentes.html">Fuentes de alimentacion</a></li>
+    </ul>
+  </nav>
+
+  
+  <section class="productos">
+    <h1>PROCESADORES</h1>
+    <div class="grid">
+    
+     <div class="card">
+  <img src="https://clonesyperifericos.com/wp-content/uploads/2024/11/Procesador-Intel-Core-Ultra-5-245K-5.2-Ghz.webp" alt="Producto 1">
+  <div class="card-body">
+    <h3>Procesador Intel Core Ultra 5 245K</h3>
+    <span class="price">$1.500.000</span>
+    <div class="acciones">
+      <button class="btn btn-carrito" data-id="p1">🛒 Añadir al carrito</button>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://clonesyperifericos.com/wp-content/uploads/2024/12/Procesador-AMD-Ryzen-7-8700F-5.0Ghz.webp" alt="Producto 2">
+  <div class="card-body">
+    <h3>Procesador AMD Ryzen 7 8700F</h3>
+    <span class="price">$1.240.000</span>
+    <div class="acciones">
+      <button class="btn btn-carrito" data-id="p2">🛒 Añadir al carrito</button>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://clonesyperifericos.com/wp-content/uploads/2024/12/Procesador-AMD-Ryzen-5-5600T-4.5Ghz.webp" alt="Producto 3">
+  <div class="card-body">
+    <h3>Procesador AMD Ryzen 5 5600T</h3>
+    <span class="price">$700.000</span>
+    <div class="acciones">
+      <button class="btn btn-carrito" data-id="p3">🛒 Añadir al carrito</button>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://clonesyperifericos.com/wp-content/uploads/Procesador-Intel-Core-i9-14900KF-6.00-GHz.webp" alt="Producto 4">
+  <div class="card-body">
+    <h3>Procesador Intel Core i9 14900KF</h3>
+    <span class="price">$2.500.000</span>
+    <div class="acciones">
+      <button class="btn btn-carrito" data-id="p4">🛒 Añadir al carrito</button>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://clonesyperifericos.com/wp-content/uploads/2022/05/1-11.webp" alt="Producto 5">
+  <div class="card-body">
+    <h3>PROCESADOR INTEL CORE I3-12100F 4.30</h3>
+    <span class="price">$700.000</span>
+    <div class="acciones">
+      <button class="btn btn-carrito" data-id="p5">🛒 Añadir al carrito</button>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://clonesyperifericos.com/wp-content/uploads/2023/01/7900.webp" alt="Producto 6">
+  <div class="card-body">
+    <h3>PROCESADOR AMD RYZEN 9 7900 AM5</h3>
+    <span class="price">$1.800.000</span>
+    <div class="acciones">
+      <button class="btn btn-carrito" data-id="p6">🛒 Añadir al carrito</button>
+    </div>
+  </div>
+</div>
+
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

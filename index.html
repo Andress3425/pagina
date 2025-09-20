@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu principal</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navegacion">
+      <ul>
+        <li><a href="index.html" class="menu">INICIO</a></li>
+        <li><a href="ram.html" class="menu">PRODUCTOS</a></li>
+        <li><a href="conocenos.html" class="menu">CONÓCENOS</a></li>
+        <li><img src="./img/icons8-carrito-de-compras-100.png" alt="Carrito" class="carrito"></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<div class="carousel">
+    <img src="https://i.pinimg.com/736x/64/a8/a7/64a8a7ac886ee15f1b927a24f491d15c.jpg" alt="">
+    <img src="https://i.pinimg.com/1200x/be/7d/1f/be7d1faa62a4c78264e00db33ef1948d.jpg" alt="">
+    <img src="https://i.pinimg.com/1200x/e2/c1/1c/e2c11cb0d80b94ee57bb0e0d8810f69b.jpg" alt="">
+    <img src="https://i.pinimg.com/1200x/4d/11/b0/4d11b08ba9ba6801d35ec2793dedb518.jpg" alt="">
+</div>
+
+  
+  <section class="categorias">
+    <div class="container">
+      <div class="obj">
+        <img src="img/icons8-hdd-100.png" alt="HDD">
+        <a href="hdd.html" class="link">Disco duro</a>
+      </div>
+      <div class="obj">
+        <img src="img/icons8-motherboard-100.png" alt="">
+        <a href="mother.html" class="link">Placa base</a>
+      </div>
+      <div class="obj">
+        <img src="img/icons8-processor-100.png" alt="CPU">
+        <a href="cpu.html" class="link">Procesadores</a>
+      </div>
+      <div class="obj">
+        <img src="img/icons8-ram-100.png" alt="RAM">
+        <a href="ram.html" class="link">RAM</a>
+      </div>
+      <div class="obj">
+        <img src="img/icons8-video-card-100.png" alt="Video Card">
+        <a href="video.html" class="link">Tarjeta gráfica</a>
+      </div>
+      <div class="obj">
+        <img src="img/icons8-ventilador-100.png" alt="Fuente">
+        <a href="fuentes.html" class="link">Fuentes</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="ofertas">
+    <h1>Ofertas del día</h1>
+    <div class="grid">
+  
+      <div class="card">
+        <img src="https://cdnx.jumpseller.com/tienda-gamer-medellin/image/67691129/resize/300/300?1758268053" alt="RTX 5060">
+        <div class="card-body">
+          <h3>RTX 5060 PRIME OC 8GBS - ASUS</h3>
+          <h4 class="old">$5.000.000</h4>
+          <span class="price">$4.000.000</span>
+          <div class="acciones">
+            <button class="btn btn-carrito" data-id="rtx5060">🛒 Añadir al carrito</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_642180-MLA91456739762_092025-F.webp" alt="Ryzen 7 8700F">
+        <div class="card-body">
+          <h3>RYZEN 7 8700F / 8 NUCLEOS - 16 HILOS A 5,0GHZ</h3>
+          <h4 class="old">$5.000.000</h4>
+          <span class="price">$4.055.000</span>
+          <div class="acciones">
+            <button class="btn btn-carrito" data-id="ryzen8700f">🛒 Añadir al carrito</button>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="card">
+        <img src="https://cdnx.jumpseller.com/tienda-gamer-medellin/image/67691299/resize/300/300?1758269166" alt="Ryzen 7 7800X3D">
+        <div class="card-body">
+          <h3>RYZEN 7 7800X 3D / 8 NUCLEOS - 16 HILOS A 5,0GHZ</h3>
+          <h4 class="old">$6.000.000</h4>
+          <span class="price">$4.500.500</span>
+          <div class="acciones">
+            <button class="btn btn-carrito" data-id="ryzen7800x3d">🛒 Añadir al carrito</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+<div id="mini-carrito" class="mini-carrito">
+  <h3>🛒 Carrito</h3>
+  <ul id="lista-carrito"></ul>
+  <p><strong>Total:</strong> $<span id="total">0</span></p>
+  <button id="finalizar">Finalizar compra</button>
+</div>
+
+
+  <footer>
+    <h3>Contacto</h3>
+    <p>Email: fabioholguin6308@politecnicomayor.edu.co</p>
+    <p>Tel: +57 300 123 4567</p>
+    <p>© 2025 Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

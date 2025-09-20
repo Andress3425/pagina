@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memorias RAM</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+  <header>
+    <nav class="navegacion">
+      <ul>
+        <li><a href="index.html" class="menu">INICIO</a></li>
+        <li><a href="ram.html" class="menu">PRODUCTOS</a></li>
+        <li><a href="conocenos.html" class="menu">CONÓCENOS</a></li>
+        <li><img src="./img/icons8-carrito-de-compras-100.png" alt="Carrito" class="carrito"></li>
+      </ul>
+    </nav>
+  </header>
+
+  <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+  <nav class="sidebar">
+    <h2>CATEGORÍAS</h2>
+    <ul>
+      <li><a href="hdd.html">Discos Duros</a></li>
+      <li><a href="mother.html">Placas Base</a></li>
+      <li><a href="cpu.html">Procesadores</a></li>
+      <li><a href="ram.html">Memorias RAM</a></li>
+      <li><a href="video.html">Tarjetas de Video</a></li>
+      <li><a href="fuentes.html">Fuentes de alimentación</a></li>
+    </ul>
+  </nav>
+
+<div id="mini-carrito" class="mini-carrito">
+  <h3>🛒 Carrito</h3>
+  <ul id="lista-carrito"></ul>
+  <p><strong>Total:</strong> $<span id="total">0</span></p>
+  <button id="finalizar">Finalizar compra</button>
+</div>
+
+  <section class="productos">
+    <h1>MEMORIAS RAM</h1>
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/02/Memoria-Spectrix-D35G-DDR4-RGB.webp" alt="Producto 1">
+        <div class="card-body">
+          <h3>Memoria Ram SPECTRIX D35G 32GB</h3>
+          <span class="price">$370.000</span>
+          <button class="btn btn-carrito" data-id="ram1">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/04/memoria-ram-corsair-vengeance-rgb-ddr5-32gb-6000mhz.webp" alt="Producto 2">
+        <div class="card-body">
+          <h3>Memoria Ram Vengeance 96GB</h3>
+          <span class="price">$1.500.000</span>
+          <button class="btn btn-carrito" data-id="ram2">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2024/06/Predator-Hermes-48GB-2x24-7200MHz-RGB-DDR5-Black.webp" alt="Producto 3">
+        <div class="card-body">
+          <h3>Predator Hermes 48GB 2x24 8000MHz</h3>
+          <span class="price">$1.800.000</span>
+          <button class="btn btn-carrito" data-id="ram3">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/09/D41-32gb-2x16-3200-ddr4.webp" alt="Producto 4">
+        <div class="card-body">
+          <h3>Memoria Ram 32gb 3200Mhz 2x16</h3>
+          <span class="price">$400.000</span>
+          <button class="btn btn-carrito" data-id="ram4">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2024/08/Memoria-Ram-XPG-16GB-6000-MTs-Lancer-Blade-RGB-DDR5.webp" alt="Producto 5">
+        <div class="card-body">
+          <h3>Memoria Ram XPG 32GB 6000 MTs</h3>
+          <span class="price">$666.000</span>
+          <button class="btn btn-carrito" data-id="ram5">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2024/06/Predator-Hermes-48GB-2x24-7200MHz-RGB-DDR5-White.webp" alt="Producto 6">
+        <div class="card-body">
+          <h3>Memoria Ram XPG 32GB 6000 MTs</h3>
+          <span class="price">$1.500.000</span>
+          <button class="btn btn-carrito" data-id="ram6">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarjetas de video</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+  <header>
+    <nav class="navegacion">
+      <ul>
+        <li><a href="index.html" class="menu">INICIO</a></li>
+        <li><a href="ram.html" class="menu">PRODUCTOS</a></li>
+        <li><a href="conocenos.html" class="menu">CONÓCENOS</a></li>
+        <li><img src="./img/icons8-carrito-de-compras-100.png" alt="Carrito" class="carrito"></li>
+      </ul>
+    </nav>
+  </header>
+
+  <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+  <nav class="sidebar">
+    <h2>CATEGORÍAS</h2>
+    <ul>
+      <li><a href="hdd.html">Discos Duros</a></li>
+      <li><a href="mother.html">Placas Base</a></li>
+      <li><a href="cpu.html">Procesadores</a></li>
+      <li><a href="ram.html">Memorias RAM</a></li>
+      <li><a href="video.html">Tarjetas de Video</a></li>
+      <li><a href="fuentes.html">Fuentes de alimentacion</a></li>
+    </ul>
+  </nav>
+
+<div id="mini-carrito" class="mini-carrito">
+  <h3>🛒 Carrito</h3>
+  <ul id="lista-carrito"></ul>
+  <p><strong>Total:</strong> $<span id="total">0</span></p>
+  <button id="finalizar">Finalizar compra</button>
+</div>
+
+  <section class="productos">
+    <h1>TARJETAS DE VIDEO</h1>
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://cdnx.jumpseller.com/tienda-gamer-medellin/image/61320614/resize/300/300?1741899522" alt="Producto 1">
+        <div class="card-body">
+          <h3>RTX 5090 ASTRAL RGB 32GBS - ASUS ROG STRIX</h3>
+          <span class="price">$2.500.000</span>
+          <button class="btn btn-carrito" data-id="video1">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+      
+      <div class="card">
+        <img src="https://cdnx.jumpseller.com/tienda-gamer-medellin/image/60430909/resize/300/300?1740243706" alt="Producto 2">
+        <div class="card-body">
+          <h3>RTX 5080 AERO WHITE OC 3 FANS 16GBS SFF - GIGABYTE</h3>
+          <span class="price">$5.000.000</span>
+          <button class="btn btn-carrito" data-id="video2">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://cdnx.jumpseller.com/tienda-gamer-medellin/image/66320916/resize/300/300?1754762945" alt="Producto 3">
+        <div class="card-body">
+          <h3>RTX 5070 TI AORUS MASTER OC WF RGB 16GBS - AORUS</h3>
+          <span class="price">$4.000.000</span>
+          <button class="btn btn-carrito" data-id="video3">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+      
+      <div class="card">
+        <img src="https://cdnx.jumpseller.com/tienda-gamer-medellin/image/67090353/resize/300/300?1756532982" alt="Producto 4">
+        <div class="card-body">
+          <h3>RTX 5060 TI GAMING OC 16GBS - MSI</h3>
+          <span class="price">$3.500.000</span>
+          <button class="btn btn-carrito" data-id="video4">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+      
+      <div class="card">
+        <img src="https://cdnx.jumpseller.com/tienda-gamer-medellin/image/66709132/resize/300/300?1755649305" alt="Producto 5">
+        <div class="card-body">
+          <h3>RTX 5070 VENTUS 2X OC 12GBS - MSI</h3>
+          <span class="price">$2.000.000</span>
+          <button class="btn btn-carrito" data-id="video5">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://cdnx.jumpseller.com/tienda-gamer-medellin/image/64477610/resize/300/300?1749838159" alt="Producto 6">
+        <div class="card-body">
+          <h3>RTX 5060 TI WINDFORCE 8GBS - GIGABYTE</h3>
+          <span class="price">$1.500.000</span>
+          <button class="btn btn-carrito" data-id="video6">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

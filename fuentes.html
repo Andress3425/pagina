@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fuentes de Alimentación</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+  
+  <header>
+    <nav class="navegacion">
+      <ul>
+        <li><a href="index.html" class="nave">INICIO</a></li>
+        <li><a href="ram.html" class="nave">PRODUCTOS</a></li>
+        <li><a href="conocenos.html" class="nave">CONÓCENOS</a></li>
+        <li>
+          <img src="./img/icons8-carrito-de-compras-100.png" alt="Carrito" class="carrito">
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <div id="mini-carrito" class="mini-carrito">
+  <h3>🛒 Carrito</h3>
+  <ul id="lista-carrito"></ul>
+  <p><strong>Total:</strong> $<span id="total">0</span></p>
+  <button id="finalizar">Finalizar compra</button>
+</div>
+
+  
+  <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+  
+  <nav class="sidebar">
+    <h2>CATEGORÍAS</h2>
+    <ul>
+      <li><a href="hdd.html">Discos Duros</a></li>
+      <li><a href="mother.html">Placas Base</a></li>
+      <li><a href="cpu.html">Procesadores</a></li>
+      <li><a href="ram.html">Memorias RAM</a></li>
+      <li><a href="video.html">Tarjetas de Video</a></li>
+      <li><a href="fuentes.html">Fuentes de alimentación</a></li>
+    </ul>
+  </nav>
+
+
+  <section class="productos">
+    <h1>FUENTES DE ALIMENTACIÓN</h1>
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/08/Fuente-de-Poder-XPG-Pylon-750w-80-plus-Bronce.webp" alt="Producto 1">
+        <div class="card-body">
+          <h3>Fuente de Poder XPG Pylon 750w 80</h3>
+          <span class="price">$337.000</span>
+          <button class="btn btn-carrito" data-id="fuente1">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/08/Fuente-de-Poder-XPG-PROBE-600W-80p-Bronce-1.webp" alt="Producto 2">
+        <div class="card-body">
+          <h3>Fuente de Poder XPG PROBE 600W</h3>
+          <span class="price">$265.000</span>
+          <button class="btn btn-carrito" data-id="fuente2">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/07/Fuente-de-Poder-Lian-Li-1000W-ATX-EDGE-GOLD-Negro.webp" alt="Producto 3">
+        <div class="card-body">
+          <h3>Fuente de Poder Lian Li 1000W ATX</h3>
+          <span class="price">$764.000</span>
+          <button class="btn btn-carrito" data-id="fuente3">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2024/09/Fuente-de-Poder-Lian-Li-EDGE-1000w-80-PLUS-PLATINO-White.webp" alt="Producto 4">
+        <div class="card-body">
+          <h3>Fuente de Poder Lian Li EDGE 1000w</h3>
+          <span class="price">$900.000</span>
+          <button class="btn btn-carrito" data-id="fuente4">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/02/Fuente-de-Poder-Gigabyte-650W-80p-Gold-GP-P650G.webp" alt="Producto 5">
+        <div class="card-body">
+          <h3>Fuente de Poder Gigabyte 650W 80p</h3>
+          <span class="price">$320.000</span>
+          <button class="btn btn-carrito" data-id="fuente5">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2024/09/Fuente-Thermaltake-Toughpower-GT-750W-Gold-Modular-8.webp" alt="Producto 6">
+        <div class="card-body">
+          <h3>Fuente Thermaltake Toughpower GT</h3>
+          <span class="price">$590.000</span>
+          <button class="btn btn-carrito" data-id="fuente6">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

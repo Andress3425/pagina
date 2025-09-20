@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placa base</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+  <header>
+    <nav class="navegacion">
+      <ul>
+        <li><a href="index.html" class="menu">INICIO</a></li>
+        <li><a href="ram.html" class="menu">PRODUCTOS</a></li>
+        <li><a href="conocenos.html" class="menu">CONÓCENOS</a></li>
+        <li><img src="./img/icons8-carrito-de-compras-100.png" alt="Carrito" class="carrito"></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+<div id="mini-carrito" class="mini-carrito">
+  <h3>🛒 Carrito</h3>
+  <ul id="lista-carrito"></ul>
+  <p><strong>Total:</strong> $<span id="total">0</span></p>
+  <button id="finalizar">Finalizar compra</button>
+</div>
+
+  
+  <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+  
+  <nav class="sidebar">
+    <h2>CATEGORÍAS</h2>
+    <ul>
+      <li><a href="hdd.html">Discos Duros</a></li>
+      <li><a href="mother.html">Placas Base</a></li>
+      <li><a href="cpu.html">Procesadores</a></li>
+      <li><a href="ram.html">Memorias RAM</a></li>
+      <li><a href="video.html">Tarjetas de Video</a></li>
+      <li><a href="fuentes.html">Fuentes de alimentacion</a></li>
+    </ul>
+  </nav>
+
+  
+  <section class="productos">
+    <h1>PLACAS BASES</h1>
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/09/Board-ASRock-B850M-Pro-RS-WiFi-White.webp" alt="Producto 1">
+        <div class="card-body">
+          <h3>Board ASRock B850M Pro RS WiFi</h3>
+          <span class="price">$812.000</span>
+          <button class="btn btn-carrito" data-id="mb1">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/07/Board-MSI-MAG-X870E-TOMAHAWK-WIFI.webp" alt="Producto 2">
+        <div class="card-body">
+          <h3>Board MSI MAG X870E TOMAHAWK</h3>
+          <span class="price">$1.500.000</span>
+          <button class="btn btn-carrito" data-id="mb2">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/06/BOARD-ASROCK-PHANTOM-GAMING-Z890-Riptide-WiFi.webp" alt="Producto 3">
+        <div class="card-body">
+          <h3>BOARD ASROCK PHANTOM GAMING</h3>
+          <span class="price">$1.700.000</span>
+          <button class="btn btn-carrito" data-id="mb3">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/06/BOARD-ASROCK-Z890-Steel-Legend-WiFi.webp" alt="Producto 4">
+        <div class="card-body">
+          <h3>BOARD ASROCK Z890 Steel Legend WiFi</h3>
+          <span class="price">$1.331.000</span>
+          <button class="btn btn-carrito" data-id="mb4">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/2025/02/Board-Gigabyte-H610M-K-DDR4-Intel-LGA-1700-1.webp" alt="Producto 5">
+        <div class="card-body">
+          <h3>Board Gigabyte H610M K DDR4 Intel</h3>
+          <span class="price">$343.000</span>
+          <button class="btn btn-carrito" data-id="mb5">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://clonesyperifericos.com/wp-content/uploads/Board-ASRock-B550-Phantom-Gaming-4-ac.webp" alt="Producto 6">
+        <div class="card-body">
+          <h3>Board ASRock B550 Phantom Gaming</h3>
+          <span class="price">$500.000</span>
+          <button class="btn btn-carrito" data-id="mb6">🛒 Añadir al carrito</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
